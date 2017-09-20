@@ -1,8 +1,7 @@
-**# Welcome to Gomoku!!**
+# **Welcome to Gomoku Download instructions!!**
 
-Download instructions:
 
-## **Step1:**  To start the game, clone this repository ,navigate into the directory called Gomoku_GameTreeSearch and run Python2 on the file called GUI.py:
+## **Step1:**  To start the game, clone this repository ,navigate into the directory called Gomoku-GameTreeSearch and run Python2 on the file called GUI.py:
 
 ![Terminal](https://github.com/zuoyigehaobing/Gomoku-GameTreeSearch/blob/master/img/instruction1.png)
 
@@ -26,9 +25,9 @@ You'll see the following:
 ##if you want try different depths, you can also manually set the depth in the minimax search file. However, if it is larger than 4, the response time for each step is crazy long since the searching state is so huge.
 
 
-**## click Quit to exit the game, Enjoy!**
+## **click Quit to exit the game, Enjoy!**
 
 
-				Copy right reserved to ：**
-				Bin Liu ：bbin.liu@mail.utoronto.ca**
-				BingZhao Shan : bingzhao.shan@mail.utoronto.ca**
+				**Copy right reserved to:**
+				**Bin Liu ：bbin.liu@mail.utoronto.ca**
+				**BingZhao Shan : bingzhao.shan@mail.utoronto.ca**
