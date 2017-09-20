@@ -29,6 +29,6 @@ You'll see the following:
 **## click Quit to exit the game, Enjoy!**
 
 
-				              **Copy right reserved to ：**
-				              **Bin Liu ：bbin.liu@mail.utoronto.ca**
-				              **BingZhao Shan : bingzhao.shan@mail.utoronto.ca**
+				Copy right reserved to ：**
+				Bin Liu ：bbin.liu@mail.utoronto.ca**
+				BingZhao Shan : bingzhao.shan@mail.utoronto.ca**
